@@ -8,8 +8,7 @@ import { startPing } from "./ping";
 type HandShake = () => Promise<void>;
 
 export type ConnectionErrors =
-  | "CannotConnectToRelayPeer"
-  | "CannotConnectToAnyOfRelayPeers";
+  "CannotConnectToRelayPeer" | "CannotConnectToAnyOfRelayPeers";
 
 export const createPeerConnectionHandler = ({
   relayPeerIds,

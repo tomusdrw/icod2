@@ -46,10 +46,7 @@ export type LeaderSendsPartialStateMessage = {
 };
 
 export type RestoreBoxesMessage =
-  | KeyholderHello
-  | LeaderWelcome
-  | LeaderError
-  | LeaderSendsPartialStateMessage;
+  KeyholderHello | LeaderWelcome | LeaderError | LeaderSendsPartialStateMessage;
 
 export function isKeyholderHello(msg: object): msg is KeyholderHello {
   return (

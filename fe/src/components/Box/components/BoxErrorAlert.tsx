@@ -11,9 +11,7 @@ import { Alert } from "@/ui/Alert";
 import { Button } from "@/ui/Button";
 
 type PossibleErrors =
-  | RoomRegistrationErrors
-  | Libp2pServiceErrors
-  | ConnectionErrors;
+  RoomRegistrationErrors | Libp2pServiceErrors | ConnectionErrors;
 
 type Props = {
   error?: PossibleErrors;
