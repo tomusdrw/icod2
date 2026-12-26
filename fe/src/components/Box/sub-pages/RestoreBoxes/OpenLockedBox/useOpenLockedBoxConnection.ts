@@ -11,10 +11,7 @@ import { useOnChangeShareablePartOfState } from "./useSelectiveStatePusher";
 import { useSendMessageProto } from "./useSendMessageProto";
 
 export type ErrorTypes =
-  | RoomRegistrationErrors
-  | Libp2pServiceErrors
-  | ConnectionErrors
-  | undefined;
+  RoomRegistrationErrors | Libp2pServiceErrors | ConnectionErrors | undefined;
 
 export function useOpenLockedBoxConnection({
   roomToken,
